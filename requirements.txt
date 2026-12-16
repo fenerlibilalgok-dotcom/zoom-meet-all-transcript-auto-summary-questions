@@ -1,0 +1,4 @@
+faster-whisper>=1.0
+soundcard>=0.4.3
+numpy
+openai>=1.0   # optional, only for AI-written notes
